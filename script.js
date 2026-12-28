@@ -1,129 +1,31 @@
-/* ==========================================
-   Riwaj Neupane - Portfolio JavaScript
-   Vanilla JavaScript
-   ========================================== */
 
-"use strict";
+// MOBILE NAVIGATION
 
-document.addEventListener("DOMContentLoaded", () => {
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-  const menuToggle = document.querySelector(".menu-toggle");
-  const navLinks = document.querySelector(".nav-links");
-  const year = document.querySelector("#current-year");
+menuToggle.addEventListener("click", function () {
 
-  // 1. Automatically update the footer year
-  if (year) {
-    year.textContent = new Date().getFullYear();
-  }
+    navLinks.classList.toggle("open");
 
-  // 2. Mobile navigation menu
-  if (menuToggle && navLinks) {
+});
 
-    menuToggle.addEventListener("click", () => {
+// CLOSE MENU AFTER CLICKING A LINK
 
-      const isOpen =
-        menuToggle.getAttribute("aria-expanded") === "true";
+const navigationLinks = document.querySelectorAll(".nav-links a");
 
-      menuToggle.setAttribute(
-        "aria-expanded",
-        String(!isOpen)
-      );
+navigationLinks.forEach(function (link) {
 
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Open navigation" : "Close navigation"
-      );
+    link.addEventListener("click", function () {
 
-      navLinks.classList.toggle("is-open", !isOpen);
+        navLinks.classList.remove("open");
 
     });
 
-    // Close menu when a navigation link is clicked
-    navLinks.querySelectorAll("a").forEach((link) => {
+});
 
-      link.addEventListener("click", () => {
+// AUTOMATIC FOOTER YEAR
 
-        navLinks.classList.remove("is-open");
+const year = document.getElementById("year");
 
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-        menuToggle.setAttribute(
-          "aria-label",
-          "Open navigation"
-        );
-
-      });
-
-    });
-
-    // Close mobile navigation using Escape key
-    document.addEventListener("keydown", (event) => {
-
-      if (
-        event.key === "Escape" &&
-        navLinks.classList.contains("is-open")
-      ) {
-
-        navLinks.classList.remove("is-open");
-
-        menuToggle.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-        menuToggle.setAttribute(
-          "aria-label",
-          "Open navigation"
-        );
-
-        menuToggle.focus();
-
-      }
-
-    });
-
-  }
-
-  // 3. Scroll reveal animations
-  const revealItems = document.querySelectorAll(".reveal");
-
-  if ("IntersectionObserver" in window) {
-
-    const observer = new IntersectionObserver(
-      (entries, currentObserver) => {
-
-        entries.forEach((entry) => {
-
-          if (entry.isIntersecting) {
-
-            entry.target.classList.add("is-visible");
-
-            currentObserver.unobserve(entry.target);
-
-          }
-
-        });
-
-      },
-      {
-        threshold: 0.12
-      }
-    );
-
-    revealItems.forEach((item) => {
-      observer.observe(item);
-    });
-
-  } else {
-
-    // Fallback for older browsers
-    revealItems.forEach((item) => {
-      item.classList.add("is-visible");
-    });
-
-  }
-
-}); 
+year.textContent = new Date().getFullYear();
