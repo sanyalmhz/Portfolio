@@ -1,317 +1,335 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanyal Maharjan | Frontend Developer</title>
+    <title>Sanyal Maharjan | Personal Portfolio | DAV College</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">SANYAL<span>.</span></a>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Sanyal<span>.</span></a>
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation">☰</button>
-
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
-<!-- HERO SECTION -->
-<section class="hero" id="home">
-    <div class="hero-content">
-        <p class="welcome">HELLO, I'M</p>
-
-        <h1>Sanyal <span>Maharjan.</span></h1>
-
-        <h2>Frontend Developer | BCA Student</h2>
-
-        <p>
-            I am a passionate BCA student at DAV College,
-            interested in frontend development and modern
-            technologies. I enjoy creating clean, responsive
-            and user-friendly websites.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">View My Work ↗</a>
-            <a href="#contact" class="btn secondary">Contact Me</a>
-        </div>
-
-        <p class="location">⌖ Siddhipur, Lalitpur, Nepal</p>
-    </div>
-
-    <div class="code-card">
-        <div class="code-header">
-            <span>● ● ●</span>
-            <span>developer.js</span>
-        </div>
-
-        <pre>
-const developer = {
-  name: "Sanyal",
-  role: "Frontend Developer",
-  skills: [
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  learning: true,
-  creative: true
-};
-
-console.log("Hello World!");
-        </pre>
-    </div>
-</section>
-
-<!-- ABOUT SECTION -->
-<section class="section" id="about">
-    <div class="section-heading">
-        <p>01 / ABOUT ME</p>
-        <h2>About <span>Me</span></h2>
-    </div>
-
-    <div class="about-container">
-        <div class="about-text">
-            <h3>Learning Today, Building Tomorrow.</h3>
-
-            <p>
-                I am a passionate BCA student at DAV College
-                with an interest in frontend web development
-                and modern technologies. I enjoy learning how
-                websites work and building clean, responsive,
-                and user-friendly web interfaces. I am currently
-                developing my skills in HTML, CSS, JavaScript,
-                and programming fundamentals.
-            </p>
-        </div>
-
-        <div class="info-card">
-            <p><strong>Full Name:</strong> Sanyal Maharjan</p>
-            <p><strong>Date of Birth:</strong> 03 February 2008</p>
-            <p><strong>Address:</strong> Siddhipur, Lalitpur</p>
-            <p><strong>Phone:</strong> 9744669910</p>
-            <p><strong>Email:</strong> sanyalmhz@gmail.com</p>
-        </div>
-    </div>
-</section>
-
-<!-- EDUCATION SECTION -->
-<section class="section" id="education">
-    <div class="section-heading">
-        <p>02 / EDUCATION</p>
-        <h2>My <span>Education</span></h2>
-    </div>
-
-    <div class="education-card">
-        <h3>Bachelor of Computer Applications (BCA)</h3>
-        <h4>DAV College, Nepal</h4>
-        <p>Semester: First Semester</p>
-        <p>Level: Undergraduate</p>
-        <span class="current">Currently Studying</span>
-    </div>
-</section>
-
-<!-- SKILLS SECTION -->
-<section class="section" id="skills">
-    <div class="section-heading">
-        <p>03 / MY TOOLKIT</p>
-        <h2>Technical <span>Skills</span></h2>
-    </div>
-
-    <div class="skills-container">
-
-        <div class="skill-card">
-            <h3>HTML5</h3>
-            <p>Learning web page structure.</p>
-            <div class="progress"><span style="width:70%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>CSS3</h3>
-            <p>Learning website styling.</p>
-            <div class="progress"><span style="width:60%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>JavaScript Basics</h3>
-            <p>Learning programming logic.</p>
-            <div class="progress"><span style="width:40%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>C Programming</h3>
-            <p>Understanding programming fundamentals.</p>
-            <div class="progress"><span style="width:45%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>Responsive Design</h3>
-            <p>Creating mobile-friendly websites.</p>
-            <div class="progress"><span style="width:50%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>Computer Knowledge</h3>
-            <p>Basic computer fundamentals.</p>
-            <div class="progress"><span style="width:65%"></span></div>
-        </div>
-
-        <div class="skill-card">
-            <h3>MS Office</h3>
-            <p>Basic office applications.</p>
-            <div class="progress"><span style="width:65%"></span></div>
-        </div>
-
-    </div>
-</section>
-
-<!-- PROJECTS SECTION -->
-<section class="section" id="projects">
-    <div class="section-heading">
-        <p>04 / MY WORK</p>
-        <h2>Sample <span>Projects</span></h2>
-    </div>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <div class="project-icon">01</div>
-            <h3>Personal Portfolio Website</h3>
-            <p>
-                A responsive personal portfolio website
-                created using HTML and CSS.
-            </p>
-            <div class="technologies">HTML5 · CSS3</div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-icon">02</div>
-            <h3>Simple Calculator</h3>
-            <p>
-                A basic calculator for performing
-                arithmetic operations.
-            </p>
-            <div class="technologies">HTML · CSS · JavaScript</div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-icon">03</div>
-            <h3>Landing Page Design</h3>
-            <p>
-                A modern landing page with a clean
-                layout and navigation.
-            </p>
-            <div class="technologies">HTML · CSS</div>
-        </div>
-
-    </div>
-</section>
-
-<!-- SOFT SKILLS AND INTERESTS -->
-<section class="section" id="interests">
-    <div class="section-heading">
-        <p>05 / PERSONALITY</p>
-        <h2>More About <span>Me</span></h2>
-    </div>
-
-    <div class="two-columns">
-
-        <div class="list-card">
-            <h3>Soft Skills</h3>
-            <ul>
-                <li>Problem Solving</li>
-                <li>Communication</li>
-                <li>Teamwork</li>
-                <li>Creativity</li>
-                <li>Continuous Learning</li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Sanyal Maharjan</span></h1>
+
+            <h2>BCA First Semester Student</h2>
+
+            <p class="hero-description">
+                Passionate about technology, programming and learning
+                new skills. Welcome to my personal portfolio website.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary-btn">Explore More</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
         </div>
 
-        <div class="list-card">
-            <h3>Interests</h3>
-            <ul>
-                <li>Web Development</li>
-                <li>Programming</li>
-                <li>Learning New Technologies</li>
-                <li>UI/UX Design</li>
-                <li>Exploring Technology</li>
-            </ul>
+        <div class="hero-card">
+            <div class="code-header">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="code-content">
+                <p><span class="purple">const</span> student = {</p>
+                <p>&nbsp;&nbsp;name: <span class="green">"Sanyal"</span>,</p>
+                <p>&nbsp;&nbsp;course: <span class="green">"BCA"</span>,</p>
+                <p>&nbsp;&nbsp;college: <span class="green">"DAV College"</span>,</p>
+                <p>&nbsp;&nbsp;passion: <span class="green">"Technology"</span></p>
+                <p>};</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-heading">
+            <p class="subtitle">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
         </div>
 
-    </div>
-</section>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Hello! I'm Sanyal Maharjan.</h3>
 
-<!-- CAREER OBJECTIVE -->
-<section class="section objective">
-    <div class="objective-card">
-        <p>MY CAREER OBJECTIVE</p>
-        <h2>Building Skills Today,<br>
-            Creating Experiences Tomorrow.</h2>
+                <p>
+                    I am a BCA first semester student at DAV College,
+                    Nepal. I am interested in computers, technology
+                    and programming.
+                </p>
 
+                <p>
+                    I enjoy learning new things, exploring technology
+                    and developing my knowledge of computer science.
+                    My goal is to become a skilled IT professional.
+                </p>
+            </div>
+
+            <div class="about-details">
+                <div class="detail-card">
+                    <h4>Full Name</h4>
+                    <p>Sanyal Maharjan</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>Date of Birth</h4>
+                    <p>03 February 2008</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>Address</h4>
+                    <p>Siddhipur, Lalitpur</p>
+                </div>
+
+                <div class="detail-card">
+                    <h4>Course</h4>
+                    <p>Bachelor of Computer Applications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section alternate">
+        <div class="section-heading">
+            <p class="subtitle">MY ACADEMIC BACKGROUND</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="education-card">
+            <div class="education-icon">🎓</div>
+
+            <div>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <h4>DAV College, Nepal</h4>
+                <p>Currently studying in First Semester.</p>
+                <span class="status">Currently Studying</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-heading">
+            <p class="subtitle">WHAT I KNOW</p>
+            <h2>Technical <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML5</h3>
+                <p>Understanding webpage structure.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS3</h3>
+                <p>Learning webpage styling and design.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Learning basic programming concepts.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Computer Basics</h3>
+                <p>Knowledge of computer fundamentals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section alternate">
+        <div class="section-heading">
+            <p class="subtitle">MY WORK</p>
+            <h2>Sample <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-number">01</div>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A personal website created using HTML, CSS
+                    and JavaScript to introduce myself and my skills.
+                </p>
+                <span class="project-tag">HTML / CSS / JS</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <h3>Basic Calculator</h3>
+                <p>
+                    A simple calculator project designed to perform
+                    basic mathematical operations.
+                </p>
+                <span class="project-tag">HTML / CSS / JS</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <h3>Student Information Page</h3>
+                <p>
+                    A basic webpage displaying student information
+                    in an organized and attractive format.
+                </p>
+                <span class="project-tag">HTML / CSS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills Section -->
+    <section id="soft-skills" class="section">
+        <div class="section-heading">
+            <p class="subtitle">PERSONAL QUALITIES</p>
+            <h2>Soft <span>Skills</span></h2>
+        </div>
+
+        <div class="soft-skills-container">
+            <div class="soft-skill">Communication</div>
+            <div class="soft-skill">Teamwork</div>
+            <div class="soft-skill">Problem Solving</div>
+            <div class="soft-skill">Time Management</div>
+            <div class="soft-skill">Creativity</div>
+            <div class="soft-skill">Quick Learning</div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section alternate">
+        <div class="section-heading">
+            <p class="subtitle">WHAT I ENJOY</p>
+            <h2>My <span>Hobbies</span></h2>
+        </div>
+
+        <div class="hobbies-container">
+
+            <div class="hobby-card">
+                <div class="hobby-icon">🎮</div>
+                <h3>Gaming</h3>
+                <p>
+                    Playing games and exploring different gaming experiences.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">🎵</div>
+                <h3>Listening to Music</h3>
+                <p>
+                    Enjoying different types of music in my free time.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">⚽</div>
+                <h3>Football</h3>
+                <p>
+                    Watching and enjoying football matches.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <div class="hobby-icon">💻</div>
+                <h3>Exploring Technology</h3>
+                <p>
+                    Learning about new technologies and digital tools.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section id="career" class="section">
+        <div class="section-heading">
+            <p class="subtitle">MY FUTURE GOAL</p>
+            <h2>Career <span>Objective</span></h2>
+        </div>
+
+        <div class="career-card">
+            <p>
+                My objective is to build a successful career in the
+                field of information technology. I want to improve my
+                programming skills, gain practical knowledge and
+                become a skilled IT professional. I believe continuous
+                learning and hard work are important for achieving
+                my goals.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alternate">
+        <div class="section-heading">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-card">
+                <div class="contact-icon">📧</div>
+                <h3>Email</h3>
+                <a href="mailto:sanyalmhz@gmail.com">
+                    sanyalmhz@gmail.com
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Phone</h3>
+                <a href="tel:9744669910">
+                    9744669910
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Location</h3>
+                <p>Siddhipur, Lalitpur, Nepal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
         <p>
-            My goal is to become a skilled frontend developer,
-            improve my programming knowledge, and build
-            meaningful digital experiences.
+            © <span id="currentYear"></span> Sanyal Maharjan.
+            All Rights Reserved.
         </p>
-    </div>
-</section>
+        <p>Designed with passion and creativity.</p>
+    </footer>
 
-<!-- CONTACT SECTION -->
-<section class="section" id="contact">
-    <div class="section-heading">
-        <p>06 / GET IN TOUCH</p>
-        <h2>Contact <span>Me</span></h2>
-    </div>
-
-    <div class="contact-card">
-        <h3>Let's Connect!</h3>
-
-        <p>
-            Feel free to contact me through email
-            or phone.
-        </p>
-
-        <p>
-            <strong>Email:</strong>
-            <a href="mailto:sanyalmhz@gmail.com">
-                sanyalmhz@gmail.com
-            </a>
-        </p>
-
-        <p>
-            <strong>Phone:</strong>
-            <a href="tel:+9779744669910">
-                +977 9744669910
-            </a>
-        </p>
-
-        <p><strong>Location:</strong> Siddhipur, Lalitpur, Nepal</p>
-    </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-    <h3>SANYAL<span>.</span></h3>
-
-    <p>BCA First Semester | DAV College, Nepal</p>
-
-    <p>
-        © <span id="year"></span>
-        Sanyal Maharjan. All Rights Reserved.
-    </p>
-</footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
