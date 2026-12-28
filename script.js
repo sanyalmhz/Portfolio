@@ -29,3 +29,4 @@ navigationLinks.forEach(function (link) {
 const year = document.getElementById("year");
 
 year.textContent = new Date().getFullYear();
+ 
